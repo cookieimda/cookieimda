@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 536" width="880" height="536" role="img" aria-labelledby="t d">
+  <title id="t">통해 앱에 쓴 색과 쓰인 자리</title>
+  <desc id="d">보라 #6C4CF1은 내가 한 말 말풍선과 주요 버튼, 민트 #3EE6C1은 켜짐·완료 표시와 말하기 버튼, 남색 #2A1B5C는 글자와 통화 화면 바탕, 살구 #FFB27A는 팁과 주의 카드, 산호 #FF6B6B는 녹음 중 표시와 끊기 버튼에 썼습니다. 오른쪽 그림에서 색이 차례로 짚어집니다.</desc>
+  <defs>
+    <style>
+      text{font-family:'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}
+      .m{font-family:ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace}
+      .in{opacity:0;animation:in .6s cubic-bezier(.2,.7,.2,1) forwards}
+      .h{opacity:0;animation:hl 12.5s ease-in-out infinite}
+      .h1{animation-delay:1s}.h2{animation-delay:3.5s}.h3{animation-delay:6s}.h4{animation-delay:8.5s}.h5{animation-delay:11s}
+      @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+      @keyframes hl{0%{opacity:0}3%,17%{opacity:1}20%,100%{opacity:0}}
+      @media (prefers-reduced-motion:reduce){.in{animation:none;opacity:1}.h{animation:none}}
+    </style>
+  </defs>
+
+  <rect width="880" height="536" rx="20" fill="#F4F1FF"/>
+  <text class="m" x="36" y="52" font-size="12.5" fill="#6C4CF1" letter-spacing="1.5">COLOUR</text>
+  <text data-max="800" x="36" y="88" font-size="25" font-weight="800" fill="#2A1B5C">앱 화면에 쓴 색과 쓰인 자리</text>
+
+  <!-- 왼쪽: 색 다섯 가지 -->
+  <rect x="36" y="112" width="456" height="380" rx="18" fill="#FFFFFF" stroke="#ECE8FB"/>
+  <g>
+    <rect class="h h1" x="46" y="124" width="436" height="64" rx="12" fill="#EFEAFF"/>
+    <rect class="h h2" x="46" y="196" width="436" height="64" rx="12" fill="#D7FBF2"/>
+    <rect class="h h3" x="46" y="268" width="436" height="64" rx="12" fill="#ECE8FB"/>
+    <rect class="h h4" x="46" y="340" width="436" height="64" rx="12" fill="#FFF1E4"/>
+    <rect class="h h5" x="46" y="412" width="436" height="64" rx="12" fill="#FFE6E6"/>
+  </g>
+  <g class="in" style="animation-delay:.1s">
+    <rect x="60" y="134" width="44" height="44" rx="12" fill="#6C4CF1"/>
+    <text x="120" y="152" font-size="15" font-weight="800" fill="#2A1B5C">보라</text><text class="m" x="158" y="152" font-size="12" fill="#645B8C">#6C4CF1</text>
+    <text data-max="350" x="120" y="173" font-size="13" fill="#645B8C">내가 한 말 말풍선, 주요 버튼</text>
+  </g>
+  <g class="in" style="animation-delay:.2s">
+    <rect x="60" y="206" width="44" height="44" rx="12" fill="#3EE6C1"/>
+    <text x="120" y="224" font-size="15" font-weight="800" fill="#2A1B5C">민트</text><text class="m" x="158" y="224" font-size="12" fill="#645B8C">#3EE6C1</text>
+    <text data-max="350" x="120" y="245" font-size="13" fill="#645B8C">켜짐·완료 표시, 말하기 버튼</text>
+  </g>
+  <g class="in" style="animation-delay:.3s">
+    <rect x="60" y="278" width="44" height="44" rx="12" fill="#2A1B5C"/>
+    <text x="120" y="296" font-size="15" font-weight="800" fill="#2A1B5C">남색</text><text class="m" x="158" y="296" font-size="12" fill="#645B8C">#2A1B5C</text>
+    <text data-max="350" x="120" y="317" font-size="13" fill="#645B8C">글자, 통화 화면 바탕</text>
+  </g>
+  <g class="in" style="animation-delay:.4s">
+    <rect x="60" y="350" width="44" height="44" rx="12" fill="#FFB27A"/>
+    <text x="120" y="368" font-size="15" font-weight="800" fill="#2A1B5C">살구</text><text class="m" x="158" y="368" font-size="12" fill="#645B8C">#FFB27A</text>
+    <text data-max="350" x="120" y="389" font-size="13" fill="#645B8C">팁과 주의 카드</text>
+  </g>
+  <g class="in" style="animation-delay:.5s">
+    <rect x="60" y="422" width="44" height="44" rx="12" fill="#FF6B6B"/>
+    <text x="120" y="440" font-size="15" font-weight="800" fill="#2A1B5C">산호</text><text class="m" x="158" y="440" font-size="12" fill="#645B8C">#FF6B6B</text>
+    <text data-max="350" x="120" y="461" font-size="13" fill="#645B8C">녹음 중 표시, 끊기 버튼</text>
+  </g>
+
+  <!-- 오른쪽: 색이 쓰인 자리를 단순하게 다시 그린 화면 -->
+  <g class="in" style="animation-delay:.3s">
+    <rect x="540" y="112" width="292" height="380" rx="30" fill="#FFFFFF" stroke="#DCD3FF" stroke-width="1.5"/>
+    <!-- 위: 녹음 중 -->
+    <circle cx="566" cy="142" r="5" fill="#FF6B6B"/>
+    <text x="580" y="147" font-size="13.5" font-weight="800" fill="#2A1B5C">통역 중</text>
+    <rect x="752" y="130" width="60" height="26" rx="13" fill="#FF6B6B"/><text x="782" y="147.500" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">끊기</text>
+    <path d="M556 170 H816" stroke="#ECE8FB"/>
+    <!-- 상대의 말: 흰 말풍선 -->
+    <rect x="556" y="184" width="176" height="38" rx="14" fill="#FFFFFF" stroke="#ECE8FB" stroke-width="1.5"/>
+    <text data-max="152" x="570" y="208" font-size="13" fill="#2A1B5C">어디가 불편하세요?</text>
+    <!-- 내가 한 말: 보라 말풍선 -->
+    <rect x="648" y="232" width="168" height="38" rx="14" fill="#6C4CF1"/>
+    <text data-max="144" x="662" y="256" font-size="13" fill="#FFFFFF">어제부터 열이 나요</text>
+    <!-- 팁 카드 -->
+    <rect x="556" y="284" width="260" height="44" rx="12" fill="#FFF1E4"/><rect x="556" y="284" width="4" height="44" rx="2" fill="#FFB27A"/>
+    <text data-max="232" x="572" y="311" font-size="12.500" fill="#2A1B5C">날짜와 금액은 한 번 더 확인하세요</text>
+    <!-- 말하기 버튼 -->
+    <rect x="556" y="344" width="260" height="46" rx="23" fill="#3EE6C1"/>
+    <text x="686" y="372" text-anchor="middle" font-size="14.500" font-weight="800" fill="#2A1B5C">말하기</text>
+    <!-- 아래 탭 -->
+    <path d="M556 414 H816" stroke="#ECE8FB"/>
+    <text x="600" y="444" text-anchor="middle" font-size="12" fill="#645B8C">홈</text>
+    <text x="686" y="444" text-anchor="middle" font-size="12" font-weight="800" fill="#6C4CF1">통역</text><circle cx="686" cy="456" r="3" fill="#3EE6C1"/>
+    <text x="772" y="444" text-anchor="middle" font-size="12" fill="#645B8C">내 정보</text>
+  </g>
+  <!-- 짚어 주는 테두리 -->
+  <g fill="none" stroke="#2A1B5C" stroke-width="2">
+    <rect class="h h1" x="643" y="227" width="178" height="48" rx="18"/>
+    <rect class="h h2" x="551" y="339" width="270" height="56" rx="28"/><circle class="h h2" cx="686" cy="456" r="8"/>
+    <rect class="h h3" x="574" y="130" width="62" height="26" rx="8"/>
+    <rect class="h h4" x="551" y="279" width="270" height="54" rx="16"/>
+    <rect class="h h5" x="747" y="125" width="70" height="36" rx="18"/><circle class="h h5" cx="566" cy="142" r="10"/>
+  </g>
+  <text data-max="800" x="36" y="518" font-size="12" fill="#645B8C">오른쪽은 색이 쓰인 자리를 단순하게 다시 그린 그림입니다. 실제 화면은 아래 녹화에 있습니다.</text>
+</svg>

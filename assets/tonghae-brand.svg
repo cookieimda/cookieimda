@@ -40,7 +40,7 @@
     </style>
   </defs>
 
-  <rect width="880" height="320" rx="20" fill="#17123A"/>
+  <rect width="880" height="320" rx="20" fill="#F4F1FF"/>
 
   <!-- 파란 말풍선: 한 사람의 말 -->
   <g class="a blue">
@@ -64,18 +64,18 @@
   <circle class="a d3" cx="297" cy="162" r="9" fill="#FFFFFF"/>
 
   <!-- 글 -->
-  <text x="500" y="70" font-size="13" font-weight="700" fill="#8E86C9" letter-spacing="1.5">통해 브랜드 아이콘</text>
+  <text x="500" y="70" font-size="13" font-weight="700" fill="#6C4CF1" letter-spacing="1.5">통해 브랜드 아이콘</text>
   <g class="a t1">
     <circle cx="507" cy="111" r="6" fill="#6F5CFF"/>
-    <text x="524" y="116" font-size="16" fill="#D8D4F2">한 사람의 말</text>
+    <text x="524" y="116" font-size="16" fill="#2A1B5C">한 사람의 말</text>
   </g>
   <g class="a t2">
     <circle cx="507" cy="143" r="6" fill="#2FBF8F"/>
-    <text x="524" y="148" font-size="16" fill="#D8D4F2">다른 사람의 말</text>
+    <text x="524" y="148" font-size="16" fill="#2A1B5C">다른 사람의 말</text>
   </g>
   <g class="a t3">
-    <text x="500" y="204" font-size="31" font-weight="800" fill="#FFFFFF">겹친 자리가</text>
-    <text x="500" y="244" font-size="31" font-weight="800" fill="#FFFFFF">가장 밝습니다</text>
-    <text x="500" y="280" font-size="14.5" fill="#B9B3E0">말이 통하면 흐려지지 않고, 더 환해집니다.</text>
+    <text x="500" y="204" font-size="31" font-weight="800" fill="#2A1B5C">겹친 자리가</text>
+    <text x="500" y="244" font-size="31" font-weight="800" fill="#2A1B5C">가장 밝습니다</text>
+    <text x="500" y="280" font-size="14.5" fill="#645B8C">말이 통하면 흐려지지 않고, 더 환해집니다.</text>
   </g>
 </svg>

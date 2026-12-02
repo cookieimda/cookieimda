@@ -1,9 +1,9 @@
 <!-- cookieimda/cookieimda 프로필 README -->
-<!-- 구성: 소개 그래픽 → 소개 → 기술 그림 → 대표 작업(통해) → 작업 기록(프로젝트 카드 + 토글, 최신이 위) → 그 밖의 작업 → 학력 -->
-<!-- 카드와 기술 그림은 tools/gen_cards.py로 만든 SVG. 새 작업은 카드 한 장과 <details> 하나를 '작업 기록' 맨 위에 추가. 상세는 한 일 / 검증한 것 / 결과 세 묶음으로 씀 -->
-<!-- 원칙: 이모지 금지 · 강조색 1개 · 그라데이션 0(브랜드 아이콘 이미지는 예외) · 커밋·PR 수는 적지 않음 · 표와 배지는 쓰지 않고 목록과 글자 링크로 -->
+<!-- 구성: 맨 위 그림(모서리를 깬 판) → 소개 → 작업 넘겨보기 → 대표 작업(통해: 아이콘 → 색 → 녹화 → 역할 흐름 → 카드) → 작업 기록(프로젝트 카드 + 토글, 최신이 위) → 그 밖의 작업 → 학력 -->
+<!-- 카드·맨 위 그림·넘겨보는 그림은 tools/gen_cards.py로 만든 SVG. 새 작업은 CARDS에 한 줄을 넣고, '작업 기록' 맨 위에 카드와 <details>를 추가. 상세는 한 일 / 검증한 것 / 결과 세 묶음으로 씀 -->
+<!-- 원칙: 이모지 금지 · 카드는 프로젝트마다 그 프로젝트 화면의 색 · 커밋·PR 수는 적지 않음 · 표와 배지는 쓰지 않고 목록과 글자 링크로 -->
 
-<img src="assets/hero.svg" alt="cookieimda · 화면을 그리는 데서 끝내지 않고, 업무 흐름과 검증 기준까지 설계합니다 · 흐름 설계, 제약 명시, 검수" width="100%">
+<img src="assets/hero.svg" alt="화면을 그리는 데서 끝내지 않고 업무 흐름과 검증 기준까지 설계합니다. AI 도구로 초안과 구현 시간을 줄이고 그 시간을 검수에 씁니다. 프로젝트 7개(팀 3, 개인 4). 대표 작업 통해: iOS App Store 출시, 실기기 22개 화면 테스트, 9건 중 8건 수정. 기술: 서비스 기획, UI/UX, 디자인 시스템, 3ds Max, Maya, Blender, Unreal Engine 5, Claude, Gemini API, Ollama, RAG, JavaScript, TypeScript, Three.js, Capacitor, Python, FastAPI, Node.js, PostgreSQL, SQL, pandas, Tableau, GA4." width="100%">
 
 복잡한 업무 요구사항을 구조화해 화면 설계와 웹 프로토타입으로 구체화합니다. 3D 그래픽에서 출발해 데이터 분석과 AI 활용 역량을 쌓았고, 화면을 그리는 데 그치지 않고 업무 흐름과 검증 기준까지 설계하는 방향으로 넓혀 왔습니다.
 
@@ -11,7 +11,11 @@
 
 <sub>정규 재직 경력은 없으며, 아래는 정부 지원·교육 연계 프로젝트와 개인 프로젝트입니다. 웹 프로토타입 구현에는 Claude 등 AI 코딩 도구를 활용했습니다.</sub>
 
-<img src="assets/skills.svg" alt="기술. 기획·디자인: 서비스 기획, UI/UX 디자인, 디자인 시스템, 3ds Max, Maya, Blender. AI & LLM: Claude, Gemini API, Local Ollama, RAG, 루브릭 기반 LLM 평가. Frontend·App: JavaScript, TypeScript, Three.js, HTML5/CSS3, Capacitor. Backend & DB: Node.js, Python, FastAPI, PostgreSQL, SQLite. Game/Simulation: Unreal Engine 5. Data & Visualization: SQL, pandas, statsmodels, Tableau, GA4, Chart.js" width="100%">
+<br>
+
+<img src="assets/carousel.svg" alt="프로젝트 표지 일곱 장이 3초마다 차례로 가운데로 넘어오는 그림: 통해, STEEL MIND, SIGNAL, EDA Studio v02, ST-ROOKIE, 생산착수·자재발주 시뮬레이터, Flood-It! GA4 분석" width="100%">
+
+<sub>3초마다 다음 작업으로 넘어갑니다. 각 작업의 내용은 아래 카드에 있습니다.</sub>
 
 <br>
 
@@ -20,6 +24,12 @@
 <img src="assets/tonghae-brand.svg" alt="파란 말풍선과 민트 말풍선이 차례로 들어와 포개어지고, 겹친 자리가 밝게 빛나는 통해 브랜드 아이콘. 겹친 자리가 가장 밝습니다" width="100%">
 
 **'통해' 브랜드 아이콘** · 서로 다른 언어를 뜻하는 두 말풍선이 포개어지는 자리가 곧 '말이 통하는 순간'입니다. 두 색이 만나는 가운데가 가장 밝은 것처럼, 말이 통한다고 어느 한쪽이 흐려지는 것이 아니라 둘 사이에 안도감과 다음 대화가 생긴다는 뜻을 담았습니다. 아이콘·앱 화면·홍보물 디자인을 도맡아 진행했습니다.
+
+<br>
+
+<img src="assets/tonghae-color.svg" alt="통해 앱에 쓴 색과 쓰인 자리. 보라 #6C4CF1: 내가 한 말 말풍선과 주요 버튼. 민트 #3EE6C1: 켜짐·완료 표시와 말하기 버튼. 남색 #2A1B5C: 글자와 통화 화면 바탕. 살구 #FFB27A: 팁과 주의 카드. 산호 #FF6B6B: 녹음 중 표시와 끊기 버튼." width="100%">
+
+**색** · 아이콘의 보라와 민트를 앱 화면까지 그대로 가져왔습니다. 보라는 내가 한 말과 눌러야 할 버튼에, 민트는 켜짐·완료처럼 '됐다'는 신호와 말하기 버튼에 썼고, 살구와 산호는 주의와 긴급에만 씁니다.
 
 <br>
 

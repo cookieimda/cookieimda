@@ -3,25 +3,24 @@
   <defs><style>
     text{font-family:'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',system-ui,sans-serif} .m{font-family:ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace}
     .in{opacity:0;animation:in .6s cubic-bezier(.2,.7,.2,1) forwards}
-    .br{stroke-dasharray:1;stroke-dashoffset:1;animation:dr .7s ease-out forwards}
     .ln{stroke-dasharray:1;stroke-dashoffset:1;animation:dr .9s ease-out 1.1s forwards}
     .dot{animation:mv 4.5s linear 2s infinite;opacity:0}
     @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
     @keyframes dr{to{stroke-dashoffset:0}}
     @keyframes mv{0%{opacity:0;transform:translateX(0)}8%{opacity:1}92%{opacity:1}100%{opacity:0;transform:translateX(var(--d))}}
-    @media (prefers-reduced-motion:reduce){.in,.br,.ln{animation:none;opacity:1;stroke-dashoffset:0}.dot{animation:none}}
+    @media (prefers-reduced-motion:reduce){.in,.ln{animation:none;opacity:1;stroke-dashoffset:0}.dot{animation:none}}
   </style></defs>
-  <rect width="880" height="318" rx="18" fill="#17123A"/>
-  <text class="m" x="48" y="60" font-size="12.5" fill="#8B7BFF" letter-spacing="1.5">07 / PROJECT</text>
-  <g><rect x="758" y="43" width="74" height="24" rx="12" fill="none" stroke="#3A3273"/><text data-max="62" x="795" y="59.5" text-anchor="middle" font-size="12.5" fill="#B9B3E0">2026.04</text></g>
-  <g><rect x="676" y="43" width="74" height="24" rx="12" fill="none" stroke="#3A3273"/><text data-max="62" x="713" y="59.5" text-anchor="middle" font-size="12.5" fill="#B9B3E0">개인 작업</text></g>
-  <g class="in" style="animation-delay:.15s"><text data-max="780" x="48" y="104" font-size="27" font-weight="800" fill="#FFFFFF">Flood-It! GA4 분석</text><text data-max="780" x="48" y="131" font-size="14.5" fill="#B9B3E0">게임 내 사용자 행동과 광고 전환 구조 분석</text></g>
-  <g class="in" style="animation-delay:0.35s"><rect x="48" y="152" width="250" height="74" rx="12" fill="#221B52"/><text data-max="214" x="66" y="190" font-size="29" font-weight="800" fill="#8B7BFF">1,606</text><text data-max="214" x="66" y="212" font-size="12.5" fill="#B9B3E0">광고 시청 기회</text></g>
-  <g class="in" style="animation-delay:0.50s"><rect x="315" y="152" width="250" height="74" rx="12" fill="#221B52"/><text data-max="214" x="333" y="190" font-size="29" font-weight="800" fill="#8B7BFF">10</text><text data-max="214" x="333" y="212" font-size="12.5" fill="#B9B3E0">전환</text></g>
-  <g class="in" style="animation-delay:0.65s"><rect x="582" y="152" width="250" height="74" rx="12" fill="#221B52"/><text data-max="214" x="600" y="190" font-size="29" font-weight="800" fill="#8B7BFF">0.62%</text><text data-max="214" x="600" y="212" font-size="12.5" fill="#B9B3E0">전환율</text></g>
-  <path class="ln" pathLength="1" d="M48 268 H832" fill="none" stroke="#3A3273" stroke-width="1.5"/>
-  <circle class="dot" style="--d:784px" cx="48" cy="268" r="3.5" fill="#8B7BFF"/>
-  <g class="in" style="animation-delay:1.00s"><rect x="48" y="255" width="47" height="26" rx="13" fill="#17123A" stroke="#8B7BFF"/><text x="58" y="272.5" font-size="12" font-weight="700" fill="#FFFFFF">한 일</text><text data-max="246" x="48" y="302" font-size="13" fill="#E4E1F7">스텝 소진 시점을 핵심 지표로</text></g>
-  <g class="in" style="animation-delay:1.20s"><rect x="315" y="255" width="43" height="26" rx="13" fill="#17123A" stroke="#8B7BFF"/><text x="325" y="272.5" font-size="12" font-weight="700" fill="#FFFFFF">검증</text><text data-max="246" x="315" y="302" font-size="13" fill="#E4E1F7">GA4 이벤트로 전환 구조 분석</text></g>
-  <g class="in" style="animation-delay:1.40s"><rect x="582" y="255" width="43" height="26" rx="13" fill="#8B7BFF" stroke="#8B7BFF"/><text x="592" y="272.5" font-size="12" font-weight="700" fill="#17123A">결과</text><text data-max="246" x="582" y="302" font-size="13" fill="#E4E1F7">버튼 미노출 문제 식별</text></g>
+  <rect width="880" height="318" rx="18" fill="#1A1D23"/>
+  <text class="m" x="48" y="60" font-size="12.5" fill="#D5DAE3" letter-spacing="1.5">07 / PROJECT</text>
+  <g><rect x="758" y="43" width="74" height="24" rx="12" fill="none" stroke="#3A3F4A"/><text data-max="62" x="795" y="59.5" text-anchor="middle" font-size="12.5" fill="#A9B0BC">2026.04</text></g>
+  <g><rect x="676" y="43" width="74" height="24" rx="12" fill="none" stroke="#3A3F4A"/><text data-max="62" x="713" y="59.5" text-anchor="middle" font-size="12.5" fill="#A9B0BC">개인 작업</text></g>
+  <g class="in" style="animation-delay:.15s"><text data-max="780" x="48" y="104" font-size="27" font-weight="800" fill="#FFFFFF">Flood-It! GA4 분석</text><text data-max="780" x="48" y="131" font-size="14.5" fill="#A9B0BC">게임 내 사용자 행동과 광고 전환 구조 분석</text></g>
+  <g class="in" style="animation-delay:0.35s"><rect x="48" y="152" width="250" height="74" rx="12" fill="#242830" fill-opacity=".86" stroke="#3A3F4A" stroke-opacity=".7"/><text data-max="214" x="66" y="190" font-size="29" font-weight="800" fill="#D5DAE3">1,606</text><text data-max="214" x="66" y="212" font-size="12.5" fill="#A9B0BC">광고 시청 기회</text></g>
+  <g class="in" style="animation-delay:0.50s"><rect x="315" y="152" width="250" height="74" rx="12" fill="#242830" fill-opacity=".86" stroke="#3A3F4A" stroke-opacity=".7"/><text data-max="214" x="333" y="190" font-size="29" font-weight="800" fill="#D5DAE3">10</text><text data-max="214" x="333" y="212" font-size="12.5" fill="#A9B0BC">전환</text></g>
+  <g class="in" style="animation-delay:0.65s"><rect x="582" y="152" width="250" height="74" rx="12" fill="#242830" fill-opacity=".86" stroke="#3A3F4A" stroke-opacity=".7"/><text data-max="214" x="600" y="190" font-size="29" font-weight="800" fill="#D5DAE3">0.62%</text><text data-max="214" x="600" y="212" font-size="12.5" fill="#A9B0BC">전환율</text></g>
+  <path class="ln" pathLength="1" d="M48 268 H832" fill="none" stroke="#3A3F4A" stroke-width="1.5"/>
+  <circle class="dot" style="--d:784px" cx="48" cy="268" r="3.5" fill="#D5DAE3"/>
+  <g class="in" style="animation-delay:1.00s"><rect x="48" y="255" width="47" height="26" rx="13" fill="#1A1D23" stroke="#D5DAE3"/><text x="58" y="272.5" font-size="12" font-weight="700" fill="#FFFFFF">한 일</text><text data-max="246" x="48" y="302" font-size="13" fill="#E6E9EE">스텝 소진 시점을 핵심 지표로</text></g>
+  <g class="in" style="animation-delay:1.20s"><rect x="315" y="255" width="43" height="26" rx="13" fill="#1A1D23" stroke="#D5DAE3"/><text x="325" y="272.5" font-size="12" font-weight="700" fill="#FFFFFF">검증</text><text data-max="246" x="315" y="302" font-size="13" fill="#E6E9EE">GA4 이벤트로 전환 구조 분석</text></g>
+  <g class="in" style="animation-delay:1.40s"><rect x="582" y="255" width="43" height="26" rx="13" fill="#D5DAE3" stroke="#D5DAE3"/><text x="592" y="272.5" font-size="12" font-weight="700" fill="#1A1D23">결과</text><text data-max="246" x="582" y="302" font-size="13" fill="#E6E9EE">버튼 미노출 문제 식별</text></g>
 </svg>
