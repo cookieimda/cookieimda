@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 318" width="880" height="318" role="img" aria-labelledby="t d">
+  <title id="t">통해</title><desc id="d">이주노동자·유학생 대화 준비·현장 통역 앱. 2인 팀 · UI/UX·디자인·빌드 · 2026.10 – 진행 중. 설계한 화면 흐름 17, 실기기로 테스트한 화면 22, 발견한 문제 중 고친 것 8 / 9. 한 일: 규칙 카드가 먼저, AI 응답은 그다음. 검증: Galaxy A23·S25 실기기 테스트. 결과: iOS App Store 정식 출시.</desc>
+  <defs><style>
+    text{font-family:'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',system-ui,sans-serif} .m{font-family:ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace}
+    .in{opacity:0;animation:in .6s cubic-bezier(.2,.7,.2,1) forwards}
+    .br{stroke-dasharray:1;stroke-dashoffset:1;animation:dr .7s ease-out forwards}
+    .ln{stroke-dasharray:1;stroke-dashoffset:1;animation:dr .9s ease-out 1.1s forwards}
+    .dot{animation:mv 4.5s linear 2s infinite;opacity:0}
+    @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes dr{to{stroke-dashoffset:0}}
+    @keyframes mv{0%{opacity:0;transform:translateX(0)}8%{opacity:1}92%{opacity:1}100%{opacity:0;transform:translateX(var(--d))}}
+    @media (prefers-reduced-motion:reduce){.in,.br,.ln{animation:none;opacity:1;stroke-dashoffset:0}.dot{animation:none}}
+  </style></defs>
+  <rect width="880" height="318" rx="18" fill="#17123A"/>
+  <text class="m" x="48" y="60" font-size="12.5" fill="#8B7BFF" letter-spacing="1.5">01 / PROJECT</text>
+  <g><rect x="704" y="43" width="128" height="24" rx="12" fill="none" stroke="#3A3273"/><text data-max="116" x="768" y="59.5" text-anchor="middle" font-size="12.5" fill="#B9B3E0">2026.10 – 진행 중</text></g>
+  <g><rect x="569" y="43" width="127" height="24" rx="12" fill="none" stroke="#3A3273"/><text data-max="115" x="632" y="59.5" text-anchor="middle" font-size="12.5" fill="#B9B3E0">UI/UX·디자인·빌드</text></g>
+  <g><rect x="503" y="43" width="58" height="24" rx="12" fill="none" stroke="#3A3273"/><text data-max="46" x="532" y="59.5" text-anchor="middle" font-size="12.5" fill="#B9B3E0">2인 팀</text></g>
+  <g class="in" style="animation-delay:.15s"><text data-max="780" x="48" y="104" font-size="27" font-weight="800" fill="#FFFFFF">통해</text><text data-max="780" x="48" y="131" font-size="14.5" fill="#B9B3E0">이주노동자·유학생 대화 준비·현장 통역 앱</text></g>
+  <g class="in" style="animation-delay:0.35s"><rect x="48" y="152" width="250" height="74" rx="12" fill="#221B52"/><text data-max="214" x="66" y="190" font-size="29" font-weight="800" fill="#8B7BFF">17</text><text data-max="214" x="66" y="212" font-size="12.5" fill="#B9B3E0">설계한 화면 흐름</text></g>
+  <g class="in" style="animation-delay:0.50s"><rect x="315" y="152" width="250" height="74" rx="12" fill="#221B52"/><text data-max="214" x="333" y="190" font-size="29" font-weight="800" fill="#8B7BFF">22</text><text data-max="214" x="333" y="212" font-size="12.5" fill="#B9B3E0">실기기로 테스트한 화면</text></g>
+  <g class="in" style="animation-delay:0.65s"><rect x="582" y="152" width="250" height="74" rx="12" fill="#221B52"/><text data-max="214" x="600" y="190" font-size="29" font-weight="800" fill="#8B7BFF">8 / 9</text><text data-max="214" x="600" y="212" font-size="12.5" fill="#B9B3E0">발견한 문제 중 고친 것</text></g>
+  <path class="ln" pathLength="1" d="M48 268 H832" fill="none" stroke="#3A3273" stroke-width="1.5"/>
+  <circle class="dot" style="--d:784px" cx="48" cy="268" r="3.5" fill="#8B7BFF"/>
+  <g class="in" style="animation-delay:1.00s"><rect x="48" y="255" width="47" height="26" rx="13" fill="#17123A" stroke="#8B7BFF"/><text x="58" y="272.5" font-size="12" font-weight="700" fill="#FFFFFF">한 일</text><text data-max="246" x="48" y="302" font-size="13" fill="#E4E1F7">규칙 카드가 먼저, AI 응답은 그다음</text></g>
+  <g class="in" style="animation-delay:1.20s"><rect x="315" y="255" width="43" height="26" rx="13" fill="#17123A" stroke="#8B7BFF"/><text x="325" y="272.5" font-size="12" font-weight="700" fill="#FFFFFF">검증</text><text data-max="246" x="315" y="302" font-size="13" fill="#E4E1F7">Galaxy A23·S25 실기기 테스트</text></g>
+  <g class="in" style="animation-delay:1.40s"><rect x="582" y="255" width="43" height="26" rx="13" fill="#8B7BFF" stroke="#8B7BFF"/><text x="592" y="272.5" font-size="12" font-weight="700" fill="#17123A">결과</text><text data-max="246" x="582" y="302" font-size="13" fill="#E4E1F7">iOS App Store 정식 출시</text></g>
+</svg>

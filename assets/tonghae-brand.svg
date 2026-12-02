@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="880" height="320" role="img" aria-labelledby="t d">
+  <title id="t">통해 브랜드 아이콘</title>
+  <desc id="d">파란 말풍선과 민트 말풍선이 차례로 들어와 포개어지고, 겹친 자리가 밝게 빛난 뒤 점 세 개가 나타납니다. 겹친 자리가 가장 밝습니다.</desc>
+  <defs>
+    <linearGradient id="meet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C9F3FF"/>
+      <stop offset="0.5" stop-color="#DCCBFF"/>
+      <stop offset="1" stop-color="#C4F7DF"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#D9CCFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#D9CCFF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="inBlue"><ellipse cx="215" cy="130" rx="125" ry="98"/></clipPath>
+    <style>
+      text{font-family:'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}
+      .a{animation-duration:12s;animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.2,.7,.2,1)}
+      .blue{animation-name:blue}
+      .mint{animation-name:mint}
+      .meet{animation-name:meet}
+      .halo{animation-name:halo;transform-origin:272px 162px}
+      .d1{animation-name:d1;transform-origin:247px 162px}
+      .d2{animation-name:d2;transform-origin:272px 162px}
+      .d3{animation-name:d3;transform-origin:297px 162px}
+      .t1{animation-name:t1}
+      .t2{animation-name:t2}
+      .t3{animation-name:t3}
+      @keyframes blue{0%{opacity:0;transform:translateX(-70px)}5%,96%{opacity:1;transform:translateX(0)}100%{opacity:0;transform:translateX(0)}}
+      @keyframes mint{0%,6%{opacity:0;transform:translateX(70px)}12%,96%{opacity:1;transform:translateX(0)}100%{opacity:0;transform:translateX(0)}}
+      @keyframes meet{0%,16%{opacity:0}24%,96%{opacity:1}100%{opacity:0}}
+      @keyframes halo{0%,16%{opacity:0;transform:scale(.6)}26%{opacity:1;transform:scale(1.08)}45%{opacity:.55;transform:scale(1)}62%{opacity:1;transform:scale(1.08)}80%{opacity:.55;transform:scale(1)}94%{opacity:.9;transform:scale(1.04)}100%{opacity:0;transform:scale(1)}}
+      @keyframes d1{0%,22%{opacity:0;transform:scale(0)}25%,96%{opacity:1;transform:scale(1)}100%{opacity:0}}
+      @keyframes d2{0%,24%{opacity:0;transform:scale(0)}27%,96%{opacity:1;transform:scale(1)}100%{opacity:0}}
+      @keyframes d3{0%,26%{opacity:0;transform:scale(0)}29%,96%{opacity:1;transform:scale(1)}100%{opacity:0}}
+      @keyframes t1{0%,2%{opacity:0;transform:translateY(8px)}6%,96%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+      @keyframes t2{0%,8%{opacity:0;transform:translateY(8px)}13%,96%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+      @keyframes t3{0%,18%{opacity:0;transform:translateY(10px)}26%,96%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+      @media (prefers-reduced-motion:reduce){.a{animation:none}}
+    </style>
+  </defs>
+
+  <rect width="880" height="320" rx="20" fill="#17123A"/>
+
+  <!-- 파란 말풍선: 한 사람의 말 -->
+  <g class="a blue">
+    <path d="M122 190 L92 252 L172 216 Z" fill="#4B36E6"/>
+    <ellipse cx="215" cy="130" rx="125" ry="98" fill="#4B36E6"/>
+  </g>
+
+  <!-- 민트 말풍선: 다른 사람의 말. 살짝 비쳐서 겹친 자리가 처음에는 어둡게 보입니다 -->
+  <g class="a mint">
+    <path d="M392 262 L446 300 L424 238 Z" fill="#2FBF8F"/>
+    <ellipse cx="330" cy="190" rx="118" ry="92" fill="#2FBF8F" fill-opacity="0.86"/>
+  </g>
+
+  <!-- 겹친 자리: 탁해지는 대신 밝아집니다 -->
+  <g class="a meet">
+    <ellipse cx="330" cy="190" rx="118" ry="92" fill="url(#meet)" clip-path="url(#inBlue)"/>
+  </g>
+  <circle class="a halo" cx="272" cy="162" r="120" fill="url(#halo)"/>
+  <circle class="a d1" cx="247" cy="162" r="9" fill="#FFFFFF"/>
+  <circle class="a d2" cx="272" cy="162" r="9" fill="#FFFFFF"/>
+  <circle class="a d3" cx="297" cy="162" r="9" fill="#FFFFFF"/>
+
+  <!-- 글 -->
+  <text x="500" y="70" font-size="13" font-weight="700" fill="#8E86C9" letter-spacing="1.5">통해 브랜드 아이콘</text>
+  <g class="a t1">
+    <circle cx="507" cy="111" r="6" fill="#6F5CFF"/>
+    <text x="524" y="116" font-size="16" fill="#D8D4F2">한 사람의 말</text>
+  </g>
+  <g class="a t2">
+    <circle cx="507" cy="143" r="6" fill="#2FBF8F"/>
+    <text x="524" y="148" font-size="16" fill="#D8D4F2">다른 사람의 말</text>
+  </g>
+  <g class="a t3">
+    <text x="500" y="204" font-size="31" font-weight="800" fill="#FFFFFF">겹친 자리가</text>
+    <text x="500" y="244" font-size="31" font-weight="800" fill="#FFFFFF">가장 밝습니다</text>
+    <text x="500" y="280" font-size="14.5" fill="#B9B3E0">말이 통하면 흐려지지 않고, 더 환해집니다.</text>
+  </g>
+</svg>

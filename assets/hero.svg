@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-labelledby="t d">
+  <title id="t">cookieimda · 화면을 그리는 데서 끝내지 않고, 업무 흐름과 검증 기준까지 설계합니다</title>
+  <desc id="d">문장이 한 줄씩 나타난 뒤, 흐름 설계, 제약 명시, 검수 세 단계가 선으로 이어집니다.</desc>
+  <defs><style>
+    text{font-family:'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',system-ui,sans-serif}
+    .a{animation-duration:14s;animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.2,.7,.2,1)}
+    .h1{animation-name:h1}.h2{animation-name:h2}.c1{animation-name:c1}.c2{animation-name:c2}.c3{animation-name:c3}
+    .ln{fill:none;stroke:#8B7BFF;stroke-width:2;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
+    .l1{animation-name:l1}.l2{animation-name:l2}
+    .cur{animation:blink 1s steps(1) infinite}
+    @keyframes h1{0%{opacity:0;transform:translateY(14px)}5%,97%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+    @keyframes h2{0%,5%{opacity:0;transform:translateY(14px)}11%,97%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+    @keyframes c1{0%,12%{opacity:0;transform:translateY(8px)}15%,97%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+    @keyframes l1{0%,15%{stroke-dashoffset:1}18%,97%{stroke-dashoffset:0;opacity:1}100%{opacity:0}}
+    @keyframes c2{0%,17%{opacity:0;transform:translateY(8px)}20%,97%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+    @keyframes l2{0%,20%{stroke-dashoffset:1}23%,97%{stroke-dashoffset:0;opacity:1}100%{opacity:0}}
+    @keyframes c3{0%,22%{opacity:0;transform:translateY(8px)}25%,97%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+    @keyframes blink{0%{opacity:1}50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.a,.cur{animation:none}}
+  </style></defs>
+  <rect width="1280" height="360" rx="14" fill="#17123A"/>
+  <text x="64" y="74" font-size="17" fill="#8b9bb0" letter-spacing="2">cookieimda · 서비스 기획 · UI/UX</text>
+  <g class="a h1"><text x="62" y="150" font-size="50" font-weight="800" fill="#f3f5f8">화면을 그리는 데서 끝내지 않고,</text></g>
+  <g class="a h2"><text x="62" y="216" font-size="50" font-weight="800" fill="#f3f5f8">업무 흐름과 <tspan fill="#A99BFF">검증 기준</tspan>까지 설계합니다</text></g>
+  <g font-size="19" font-weight="700">
+    <g class="a c1"><rect x="64" y="266" width="150" height="48" rx="24" fill="none" stroke="#8B7BFF" stroke-width="1.6"/><text x="139" y="296" text-anchor="middle" fill="#e6e9f2">흐름 설계</text></g>
+    <path class="a ln l1" pathLength="1" d="M214 290 H284"/>
+    <g class="a c2"><rect x="284" y="266" width="150" height="48" rx="24" fill="none" stroke="#8B7BFF" stroke-width="1.6"/><text x="359" y="296" text-anchor="middle" fill="#e6e9f2">제약 명시</text></g>
+    <path class="a ln l2" pathLength="1" d="M434 290 H504"/>
+    <g class="a c3"><rect x="504" y="266" width="120" height="48" rx="24" fill="#8B7BFF"/><text x="564" y="296" text-anchor="middle" fill="#17123A">검수</text></g>
+  </g>
+</svg>

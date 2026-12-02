@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 318" width="880" height="318" role="img" aria-labelledby="t d">
+  <title id="t">ST-ROOKIE</title><desc id="d">제철소 신입사원 온보딩 3D 학습 서비스. 5인 팀 조장 · 2026.09 – 10. 공정 인과 모델 변수 20, 변수 사이 연결 관계 17, 다시 만든 3D 공정 모델 4. 한 일: What-if 공정 실습 기획·구현. 검증: 범위 이탈 경고, 추정 계수 명시. 결과: 라이브 데모 공개.</desc>
+  <defs><style>
+    text{font-family:'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',system-ui,sans-serif} .m{font-family:ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace}
+    .in{opacity:0;animation:in .6s cubic-bezier(.2,.7,.2,1) forwards}
+    .br{stroke-dasharray:1;stroke-dashoffset:1;animation:dr .7s ease-out forwards}
+    .ln{stroke-dasharray:1;stroke-dashoffset:1;animation:dr .9s ease-out 1.1s forwards}
+    .dot{animation:mv 4.5s linear 2s infinite;opacity:0}
+    @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes dr{to{stroke-dashoffset:0}}
+    @keyframes mv{0%{opacity:0;transform:translateX(0)}8%{opacity:1}92%{opacity:1}100%{opacity:0;transform:translateX(var(--d))}}
+    @media (prefers-reduced-motion:reduce){.in,.br,.ln{animation:none;opacity:1;stroke-dashoffset:0}.dot{animation:none}}
+  </style></defs>
+  <rect width="880" height="318" rx="18" fill="#17123A"/>
+  <text class="m" x="48" y="60" font-size="12.5" fill="#8B7BFF" letter-spacing="1.5">05 / PROJECT</text>
+  <g><rect x="728" y="43" width="104" height="24" rx="12" fill="none" stroke="#3A3273"/><text data-max="92" x="780" y="59.5" text-anchor="middle" font-size="12.5" fill="#B9B3E0">2026.09 – 10</text></g>
+  <g><rect x="634" y="43" width="86" height="24" rx="12" fill="none" stroke="#3A3273"/><text data-max="74" x="677" y="59.5" text-anchor="middle" font-size="12.5" fill="#B9B3E0">5인 팀 조장</text></g>
+  <g class="in" style="animation-delay:.15s"><text data-max="780" x="48" y="104" font-size="27" font-weight="800" fill="#FFFFFF">ST-ROOKIE</text><text data-max="780" x="48" y="131" font-size="14.5" fill="#B9B3E0">제철소 신입사원 온보딩 3D 학습 서비스</text></g>
+  <g class="in" style="animation-delay:0.35s"><rect x="48" y="152" width="250" height="74" rx="12" fill="#221B52"/><text data-max="214" x="66" y="190" font-size="29" font-weight="800" fill="#8B7BFF">20</text><text data-max="214" x="66" y="212" font-size="12.5" fill="#B9B3E0">공정 인과 모델 변수</text></g>
+  <g class="in" style="animation-delay:0.50s"><rect x="315" y="152" width="250" height="74" rx="12" fill="#221B52"/><text data-max="214" x="333" y="190" font-size="29" font-weight="800" fill="#8B7BFF">17</text><text data-max="214" x="333" y="212" font-size="12.5" fill="#B9B3E0">변수 사이 연결 관계</text></g>
+  <g class="in" style="animation-delay:0.65s"><rect x="582" y="152" width="250" height="74" rx="12" fill="#221B52"/><text data-max="214" x="600" y="190" font-size="29" font-weight="800" fill="#8B7BFF">4</text><text data-max="214" x="600" y="212" font-size="12.5" fill="#B9B3E0">다시 만든 3D 공정 모델</text></g>
+  <path class="ln" pathLength="1" d="M48 268 H832" fill="none" stroke="#3A3273" stroke-width="1.5"/>
+  <circle class="dot" style="--d:784px" cx="48" cy="268" r="3.5" fill="#8B7BFF"/>
+  <g class="in" style="animation-delay:1.00s"><rect x="48" y="255" width="47" height="26" rx="13" fill="#17123A" stroke="#8B7BFF"/><text x="58" y="272.5" font-size="12" font-weight="700" fill="#FFFFFF">한 일</text><text data-max="246" x="48" y="302" font-size="13" fill="#E4E1F7">What-if 공정 실습 기획·구현</text></g>
+  <g class="in" style="animation-delay:1.20s"><rect x="315" y="255" width="43" height="26" rx="13" fill="#17123A" stroke="#8B7BFF"/><text x="325" y="272.5" font-size="12" font-weight="700" fill="#FFFFFF">검증</text><text data-max="246" x="315" y="302" font-size="13" fill="#E4E1F7">범위 이탈 경고, 추정 계수 명시</text></g>
+  <g class="in" style="animation-delay:1.40s"><rect x="582" y="255" width="43" height="26" rx="13" fill="#8B7BFF" stroke="#8B7BFF"/><text x="592" y="272.5" font-size="12" font-weight="700" fill="#17123A">결과</text><text data-max="246" x="582" y="302" font-size="13" fill="#E4E1F7">라이브 데모 공개</text></g>
+</svg>
