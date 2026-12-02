@@ -171,7 +171,7 @@ def hero():
     </style>
   </defs>''',
        f'  <path d="{notch(W,PH,r,nw,nh,bw,bh)}" fill="url(#pg)"/>',
-       f'  <g clip-path="url(#pc)"><circle cx="{W+10}" cy="{PH+70}" r="200" fill="#3FAE8E"/><rect width="{W}" height="{PH}" fill="url(#dots)" mask="url(#m1)"/><g fill="none" stroke="#FFFFFF" stroke-opacity=".38" stroke-width="1"><path d="M604 0 C560 60 600 120 660 150"/><path d="M340 {PH} C420 300 480 290 540 {PH}"/><path d="M700 {PH} C760 300 830 250 {W} 262"/></g><rect width="{W}" height="{PH}" filter="url(#gw)" opacity=".5"/></g>',
+       f'  <g clip-path="url(#pc)"><circle cx="{W+10}" cy="{PH+70}" r="200" fill="#3FAE8E"/><rect width="{W}" height="{PH}" fill="url(#dots)" mask="url(#m1)"/><g fill="none" stroke="#FFFFFF" stroke-opacity=".38" stroke-width="1"><path d="M604 0 C560 60 600 120 660 150"/><path d="M340 {PH} C420 300 480 290 540 {PH}"/><path d="M700 {PH} C760 300 830 250 {W} 262"/></g><rect width="{W}" height="{PH}" filter="url(#gw)" opacity=".16"/></g>',
        f'  <text class="m" x="40" y="56" font-size="12.5" fill="#DCD3FF" letter-spacing="1.2">cookieimda · 서비스 기획 · UI/UX</text>',
        f'  <g class="in" style="animation-delay:.1s"><text data-max="560" x="40" y="116" font-size="30" font-weight="800" fill="#FFFFFF">화면을 그리는 데서 끝내지 않고,</text><text data-max="560" x="40" y="158" font-size="30" font-weight="800" fill="#FFFFFF">업무 흐름과 검증 기준까지 설계합니다</text></g>',
        f'  <g class="in" style="animation-delay:.35s"><text data-max="560" x="40" y="196" font-size="14.5" fill="#EFEAFF">AI 도구로 초안과 구현 시간을 줄이고, 그 시간을 검수에 씁니다</text></g>']
@@ -182,20 +182,16 @@ def hero():
         x+=w
         if i<2: o.append(f'  <path d="M{x+6:.0f} 230 H{x+20:.0f} m-5 -4 l5 4 l-5 4" fill="none" stroke="#DCD3FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>'); x+=26
     # 통해 브랜드 아이콘 (밝은 원판 위)
-    o.append('''  <circle cx="742" cy="224" r="108" fill="#E9E6E3"/><rect x="634" y="116" width="216" height="216" clip-path="url(#dc)" filter="url(#gk)" opacity=".22"/>
-  <g transform="translate(607 141) scale(.5)">
-    <path d="M122 190 L92 252 L172 216 Z" fill="#4B36E6"/><ellipse cx="215" cy="130" rx="125" ry="98" fill="#4B36E6"/>
-    <g class="mint"><path d="M392 262 L446 300 L424 238 Z" fill="#2FBF8F"/><ellipse cx="330" cy="190" rx="118" ry="92" fill="#2FBF8F" fill-opacity=".86"/></g>
-    <g class="meet"><ellipse cx="330" cy="190" rx="118" ry="92" fill="url(#meet)" clip-path="url(#inBlue)"/><circle cx="247" cy="162" r="9" fill="#FFFFFF"/><circle cx="272" cy="162" r="9" fill="#FFFFFF"/><circle cx="297" cy="162" r="9" fill="#FFFFFF"/></g>
-  </g>''')
+    icon=io.open('tools/icon_b64.txt').read().strip()  # 통해 앱 아이콘에서 말풍선 부분만 잘라 넣음 (원본 그림 그대로)
+    o.append(f'  <circle cx="742" cy="224" r="110" fill="#F6F6F5"/><image x="634" y="116" width="216" height="216" clip-path="url(#dc)" href="data:image/jpeg;base64,{icon}"/>')
     # 오른쪽 위 깨진 자리: 프로젝트 수
     x0=W-nw+10
-    o.append(f'  <g class="in" style="animation-delay:.6s"><rect x="{x0}" y="0" width="{nw-10}" height="{nh-10}" rx="20" fill="#E6E6E9"/><rect x="{x0}" y="0" width="{nw-10}" height="{nh-10}" rx="20" filter="url(#gk)" opacity=".2"/><text x="{x0+20}" y="56" font-size="40" font-weight="800" fill="#2B3FB8">7</text><text data-max="150" x="{x0+58}" y="36" font-size="13.5" font-weight="800" fill="#14183F">프로젝트</text><text data-max="150" x="{x0+58}" y="58" font-size="12.5" fill="#3A3E63">팀 3 · 개인 4 · 2026.04 –</text></g>')
+    o.append(f'  <g class="in" style="animation-delay:.6s"><rect x="{x0}" y="0" width="{nw-10}" height="{nh-10}" rx="20" fill="#E6E6E9"/><rect x="{x0}" y="0" width="{nw-10}" height="{nh-10}" rx="20" filter="url(#gk)" opacity=".08"/><text x="{x0+20}" y="56" font-size="40" font-weight="800" fill="#2B3FB8">7</text><text data-max="150" x="{x0+58}" y="36" font-size="13.5" font-weight="800" fill="#14183F">프로젝트</text><text data-max="150" x="{x0+58}" y="58" font-size="12.5" fill="#3A3E63">팀 3 · 개인 4 · 2026.04 –</text></g>')
     # 왼쪽 아래 깨진 자리: 대표 작업
     y0=PH-bh+10
-    o.append(f'  <g class="in" style="animation-delay:.75s"><rect x="0" y="{y0}" width="{bw-10}" height="{bh-10}" rx="20" fill="#0E1238"/><rect x="0" y="{y0}" width="{bw-10}" height="{bh-10}" rx="20" filter="url(#gw)" opacity=".28"/><text data-max="250" x="22" y="{y0+28}" font-size="12" font-weight="700" fill="#9AA0FF" letter-spacing=".5">대표 작업 · 통해</text><text data-max="250" x="22" y="{y0+54}" font-size="18" font-weight="800" fill="#FFFFFF">iOS App Store 출시</text><text data-max="250" x="22" y="{y0+76}" font-size="12" fill="#B9B3E0">실기기 22개 화면 테스트 · 9건 중 8건 수정</text></g>')
+    o.append(f'  <g class="in" style="animation-delay:.75s"><rect x="0" y="{y0}" width="{bw-10}" height="{bh-10}" rx="20" fill="#0E1238"/><rect x="0" y="{y0}" width="{bw-10}" height="{bh-10}" rx="20" filter="url(#gw)" opacity=".1"/><text data-max="250" x="22" y="{y0+28}" font-size="12" font-weight="700" fill="#9AA0FF" letter-spacing=".5">대표 작업 · 통해</text><text data-max="250" x="22" y="{y0+54}" font-size="18" font-weight="800" fill="#FFFFFF">iOS App Store 출시</text><text data-max="250" x="22" y="{y0+76}" font-size="12" fill="#B9B3E0">실기기 22개 화면 테스트 · 9건 중 8건 수정</text></g>')
     # 기술
-    o.append(f'  <rect x="0" y="{SY}" width="{W}" height="{SH}" rx="{r}" fill="#080E2D"/><g clip-path="url(#sc)"><circle cx="{W+20}" cy="{SY+SH+60}" r="170" fill="#2B2F9E" fill-opacity=".7"/><rect y="{SY}" width="{W}" height="{SH}" fill="url(#dots)" mask="url(#m3)"/><path d="M700 {SY+SH} C740 {SY+70} 820 {SY+40} {W} {SY+46}" fill="none" stroke="#8C93FF" stroke-opacity=".4"/><rect y="{SY}" width="{W}" height="{SH}" filter="url(#gw)" opacity=".3"/></g><text class="m" x="32" y="{SY+36}" font-size="12.5" fill="#9AA0FF" letter-spacing="1.5">SKILLS</text>')
+    o.append(f'  <rect x="0" y="{SY}" width="{W}" height="{SH}" rx="{r}" fill="#080E2D"/><g clip-path="url(#sc)"><circle cx="{W+20}" cy="{SY+SH+60}" r="170" fill="#2B2F9E" fill-opacity=".7"/><rect y="{SY}" width="{W}" height="{SH}" fill="url(#dots)" mask="url(#m3)"/><path d="M700 {SY+SH} C740 {SY+70} 820 {SY+40} {W} {SY+46}" fill="none" stroke="#8C93FF" stroke-opacity=".4"/><rect y="{SY}" width="{W}" height="{SH}" filter="url(#gw)" opacity=".1"/></g><text class="m" x="32" y="{SY+36}" font-size="12.5" fill="#9AA0FF" letter-spacing="1.5">SKILLS</text>')
     for ci,col in enumerate(SK):
         cx=32+ci*424
         for ri,(a,b) in enumerate(col):
