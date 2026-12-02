@@ -3,6 +3,19 @@
   <defs>
     <linearGradient id="meet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9F3FF"/><stop offset=".5" stop-color="#DCCBFF"/><stop offset="1" stop-color="#C4F7DF"/></linearGradient>
     <clipPath id="inBlue"><ellipse cx="215" cy="130" rx="125" ry="98"/></clipPath>
+    <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4345BC"/><stop offset=".5" stop-color="#2C2FA4"/><stop offset="1" stop-color="#232790"/></linearGradient>
+    <clipPath id="pc"><path d="M26 0 H618 A26 26 0 0 1 644 26 V66 A26 26 0 0 0 670 92 H854 A26 26 0 0 1 880 118 V334 A26 26 0 0 1 854 360 H326 A26 26 0 0 1 300 334 V282 A26 26 0 0 0 274 256 H26 A26 26 0 0 1 0 230 V26 A26 26 0 0 1 26 0 Z"/></clipPath>
+    <clipPath id="sc"><rect x="0" y="374" width="880" height="140" rx="26"/></clipPath>
+    <clipPath id="dc"><circle cx="742" cy="224" r="108"/></clipPath>
+    <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.5" fill="#FFFFFF"/></pattern>
+    <radialGradient id="f1" gradientUnits="userSpaceOnUse" cx="500" cy="360" r="210"><stop offset="0" stop-color="#FFF" stop-opacity=".42"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="f2" gradientUnits="userSpaceOnUse" cx="0" cy="40" r="170"><stop offset="0" stop-color="#FFF" stop-opacity=".5"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="f4" gradientUnits="userSpaceOnUse" cx="880" cy="170" r="150"><stop offset="0" stop-color="#FFF" stop-opacity=".45"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="f3" gradientUnits="userSpaceOnUse" cx="880" cy="374" r="260"><stop offset="0" stop-color="#FFF" stop-opacity=".4"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></radialGradient>
+    <mask id="m1"><rect width="880" height="360" fill="url(#f1)"/><rect width="880" height="360" fill="url(#f2)"/><rect width="880" height="360" fill="url(#f4)"/></mask>
+    <mask id="m3"><rect y="374" width="880" height="140" fill="url(#f3)"/></mask>
+    <filter id="gw" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.1 -.42"/></filter>
+    <filter id="gk" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="9"/><feColorMatrix values="0 0 0 0 .1  0 0 0 0 .1  0 0 0 0 .3  0 0 0 1.1 -.42"/></filter>
     <style>
     text{font-family:'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',system-ui,sans-serif} .m{font-family:ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace}
     .in{opacity:0;animation:in .7s cubic-bezier(.2,.7,.2,1) forwards}
@@ -13,7 +26,8 @@
     @media (prefers-reduced-motion:reduce){.in,.mint,.meet{animation:none;opacity:1}}
     </style>
   </defs>
-  <path d="M26 0 H618 A26 26 0 0 1 644 26 V66 A26 26 0 0 0 670 92 H854 A26 26 0 0 1 880 118 V334 A26 26 0 0 1 854 360 H326 A26 26 0 0 1 300 334 V282 A26 26 0 0 0 274 256 H26 A26 26 0 0 1 0 230 V26 A26 26 0 0 1 26 0 Z" fill="#6C4CF1"/>
+  <path d="M26 0 H618 A26 26 0 0 1 644 26 V66 A26 26 0 0 0 670 92 H854 A26 26 0 0 1 880 118 V334 A26 26 0 0 1 854 360 H326 A26 26 0 0 1 300 334 V282 A26 26 0 0 0 274 256 H26 A26 26 0 0 1 0 230 V26 A26 26 0 0 1 26 0 Z" fill="url(#pg)"/>
+  <g clip-path="url(#pc)"><circle cx="890" cy="430" r="200" fill="#3FAE8E"/><rect width="880" height="360" fill="url(#dots)" mask="url(#m1)"/><g fill="none" stroke="#FFFFFF" stroke-opacity=".38" stroke-width="1"><path d="M604 0 C560 60 600 120 660 150"/><path d="M340 360 C420 300 480 290 540 360"/><path d="M700 360 C760 300 830 250 880 262"/></g><rect width="880" height="360" filter="url(#gw)" opacity=".5"/></g>
   <text class="m" x="40" y="56" font-size="12.5" fill="#DCD3FF" letter-spacing="1.2">cookieimda · 서비스 기획 · UI/UX</text>
   <g class="in" style="animation-delay:.1s"><text data-max="560" x="40" y="116" font-size="30" font-weight="800" fill="#FFFFFF">화면을 그리는 데서 끝내지 않고,</text><text data-max="560" x="40" y="158" font-size="30" font-weight="800" fill="#FFFFFF">업무 흐름과 검증 기준까지 설계합니다</text></g>
   <g class="in" style="animation-delay:.35s"><text data-max="560" x="40" y="196" font-size="14.5" fill="#EFEAFF">AI 도구로 초안과 구현 시간을 줄이고, 그 시간을 검수에 씁니다</text></g>
@@ -22,19 +36,19 @@
   <g class="in" style="animation-delay:0.62s"><rect x="146" y="216" width="80" height="28" rx="14" fill="none" stroke="#FFFFFF" stroke-opacity=".8"/><text data-max="66" x="186" y="235" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">제약 명시</text></g>
   <path d="M232 230 H246 m-5 -4 l5 4 l-5 4" fill="none" stroke="#DCD3FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <g class="in" style="animation-delay:0.74s"><rect x="252" y="216" width="51" height="28" rx="14" fill="none" stroke="#FFFFFF" stroke-opacity=".8"/><text data-max="37" x="277" y="235" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">검수</text></g>
-  <circle cx="742" cy="224" r="108" fill="#F4F1FF"/>
+  <circle cx="742" cy="224" r="108" fill="#E9E6E3"/><rect x="634" y="116" width="216" height="216" clip-path="url(#dc)" filter="url(#gk)" opacity=".22"/>
   <g transform="translate(607 141) scale(.5)">
     <path d="M122 190 L92 252 L172 216 Z" fill="#4B36E6"/><ellipse cx="215" cy="130" rx="125" ry="98" fill="#4B36E6"/>
     <g class="mint"><path d="M392 262 L446 300 L424 238 Z" fill="#2FBF8F"/><ellipse cx="330" cy="190" rx="118" ry="92" fill="#2FBF8F" fill-opacity=".86"/></g>
     <g class="meet"><ellipse cx="330" cy="190" rx="118" ry="92" fill="url(#meet)" clip-path="url(#inBlue)"/><circle cx="247" cy="162" r="9" fill="#FFFFFF"/><circle cx="272" cy="162" r="9" fill="#FFFFFF"/><circle cx="297" cy="162" r="9" fill="#FFFFFF"/></g>
   </g>
-  <g class="in" style="animation-delay:.6s"><rect x="654" y="0" width="226" height="82" rx="20" fill="#F4F1FF"/><text x="674" y="56" font-size="40" font-weight="800" fill="#6C4CF1">7</text><text data-max="150" x="712" y="36" font-size="13.5" font-weight="800" fill="#2A1B5C">프로젝트</text><text data-max="150" x="712" y="58" font-size="12.5" fill="#645B8C">팀 3 · 개인 4 · 2026.04 –</text></g>
-  <g class="in" style="animation-delay:.75s"><rect x="0" y="266" width="290" height="94" rx="20" fill="#17123A"/><text data-max="250" x="22" y="294" font-size="12" font-weight="700" fill="#A99BFF" letter-spacing=".5">대표 작업 · 통해</text><text data-max="250" x="22" y="320" font-size="18" font-weight="800" fill="#FFFFFF">iOS App Store 출시</text><text data-max="250" x="22" y="342" font-size="12" fill="#B9B3E0">실기기 22개 화면 테스트 · 9건 중 8건 수정</text></g>
-  <rect x="0" y="374" width="880" height="140" rx="26" fill="#17123A"/><text class="m" x="32" y="410" font-size="12.5" fill="#A99BFF" letter-spacing="1.5">SKILLS</text>
-  <g class="in" style="animation-delay:0.90s"><text data-max="98" x="32" y="440" font-size="12.5" font-weight="700" fill="#A99BFF">기획·디자인</text><text data-max="296" x="136" y="440" font-size="12.5" fill="#E4E1F7">서비스 기획 · UI/UX · 디자인 시스템</text></g>
-  <g class="in" style="animation-delay:0.98s"><text data-max="98" x="32" y="466" font-size="12.5" font-weight="700" fill="#A99BFF">3D·게임</text><text data-max="296" x="136" y="466" font-size="12.5" fill="#E4E1F7">3ds Max · Maya · Blender · Unreal Engine 5</text></g>
-  <g class="in" style="animation-delay:1.06s"><text data-max="98" x="32" y="492" font-size="12.5" font-weight="700" fill="#A99BFF">AI &amp; LLM</text><text data-max="296" x="136" y="492" font-size="12.5" fill="#E4E1F7">Claude · Gemini API · Ollama · RAG</text></g>
-  <g class="in" style="animation-delay:0.94s"><text data-max="98" x="456" y="440" font-size="12.5" font-weight="700" fill="#A99BFF">Front·App</text><text data-max="296" x="560" y="440" font-size="12.5" fill="#E4E1F7">JavaScript · TypeScript · Three.js · Capacitor</text></g>
-  <g class="in" style="animation-delay:1.02s"><text data-max="98" x="456" y="466" font-size="12.5" font-weight="700" fill="#A99BFF">Backend·DB</text><text data-max="296" x="560" y="466" font-size="12.5" fill="#E4E1F7">Python · FastAPI · Node.js · PostgreSQL</text></g>
-  <g class="in" style="animation-delay:1.10s"><text data-max="98" x="456" y="492" font-size="12.5" font-weight="700" fill="#A99BFF">Data</text><text data-max="296" x="560" y="492" font-size="12.5" fill="#E4E1F7">SQL · pandas · Tableau · GA4</text></g>
+  <g class="in" style="animation-delay:.6s"><rect x="654" y="0" width="226" height="82" rx="20" fill="#E6E6E9"/><rect x="654" y="0" width="226" height="82" rx="20" filter="url(#gk)" opacity=".2"/><text x="674" y="56" font-size="40" font-weight="800" fill="#2B3FB8">7</text><text data-max="150" x="712" y="36" font-size="13.5" font-weight="800" fill="#14183F">프로젝트</text><text data-max="150" x="712" y="58" font-size="12.5" fill="#3A3E63">팀 3 · 개인 4 · 2026.04 –</text></g>
+  <g class="in" style="animation-delay:.75s"><rect x="0" y="266" width="290" height="94" rx="20" fill="#0E1238"/><rect x="0" y="266" width="290" height="94" rx="20" filter="url(#gw)" opacity=".28"/><text data-max="250" x="22" y="294" font-size="12" font-weight="700" fill="#9AA0FF" letter-spacing=".5">대표 작업 · 통해</text><text data-max="250" x="22" y="320" font-size="18" font-weight="800" fill="#FFFFFF">iOS App Store 출시</text><text data-max="250" x="22" y="342" font-size="12" fill="#B9B3E0">실기기 22개 화면 테스트 · 9건 중 8건 수정</text></g>
+  <rect x="0" y="374" width="880" height="140" rx="26" fill="#080E2D"/><g clip-path="url(#sc)"><circle cx="900" cy="574" r="170" fill="#2B2F9E" fill-opacity=".7"/><rect y="374" width="880" height="140" fill="url(#dots)" mask="url(#m3)"/><path d="M700 514 C740 444 820 414 880 420" fill="none" stroke="#8C93FF" stroke-opacity=".4"/><rect y="374" width="880" height="140" filter="url(#gw)" opacity=".3"/></g><text class="m" x="32" y="410" font-size="12.5" fill="#9AA0FF" letter-spacing="1.5">SKILLS</text>
+  <g class="in" style="animation-delay:0.90s"><text data-max="98" x="32" y="440" font-size="12.5" font-weight="700" fill="#9AA0FF">기획·디자인</text><text data-max="296" x="136" y="440" font-size="12.5" fill="#E4E1F7">서비스 기획 · UI/UX · 디자인 시스템</text></g>
+  <g class="in" style="animation-delay:0.98s"><text data-max="98" x="32" y="466" font-size="12.5" font-weight="700" fill="#9AA0FF">3D·게임</text><text data-max="296" x="136" y="466" font-size="12.5" fill="#E4E1F7">3ds Max · Maya · Blender · Unreal Engine 5</text></g>
+  <g class="in" style="animation-delay:1.06s"><text data-max="98" x="32" y="492" font-size="12.5" font-weight="700" fill="#9AA0FF">AI &amp; LLM</text><text data-max="296" x="136" y="492" font-size="12.5" fill="#E4E1F7">Claude · Gemini API · Ollama · RAG</text></g>
+  <g class="in" style="animation-delay:0.94s"><text data-max="98" x="456" y="440" font-size="12.5" font-weight="700" fill="#9AA0FF">Front·App</text><text data-max="296" x="560" y="440" font-size="12.5" fill="#E4E1F7">JavaScript · TypeScript · Three.js · Capacitor</text></g>
+  <g class="in" style="animation-delay:1.02s"><text data-max="98" x="456" y="466" font-size="12.5" font-weight="700" fill="#9AA0FF">Backend·DB</text><text data-max="296" x="560" y="466" font-size="12.5" fill="#E4E1F7">Python · FastAPI · Node.js · PostgreSQL</text></g>
+  <g class="in" style="animation-delay:1.10s"><text data-max="98" x="456" y="492" font-size="12.5" font-weight="700" fill="#9AA0FF">Data</text><text data-max="296" x="560" y="492" font-size="12.5" fill="#E4E1F7">SQL · pandas · Tableau · GA4</text></g>
 </svg>

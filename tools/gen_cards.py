@@ -147,6 +147,19 @@ def hero():
        f'''  <defs>
     <linearGradient id="meet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9F3FF"/><stop offset=".5" stop-color="#DCCBFF"/><stop offset="1" stop-color="#C4F7DF"/></linearGradient>
     <clipPath id="inBlue"><ellipse cx="215" cy="130" rx="125" ry="98"/></clipPath>
+    <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4345BC"/><stop offset=".5" stop-color="#2C2FA4"/><stop offset="1" stop-color="#232790"/></linearGradient>
+    <clipPath id="pc"><path d="{notch(W,PH,r,nw,nh,bw,bh)}"/></clipPath>
+    <clipPath id="sc"><rect x="0" y="{SY}" width="{W}" height="{SH}" rx="{r}"/></clipPath>
+    <clipPath id="dc"><circle cx="742" cy="224" r="108"/></clipPath>
+    <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.5" fill="#FFFFFF"/></pattern>
+    <radialGradient id="f1" gradientUnits="userSpaceOnUse" cx="500" cy="{PH}" r="210"><stop offset="0" stop-color="#FFF" stop-opacity=".42"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="f2" gradientUnits="userSpaceOnUse" cx="0" cy="40" r="170"><stop offset="0" stop-color="#FFF" stop-opacity=".5"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="f4" gradientUnits="userSpaceOnUse" cx="{W}" cy="170" r="150"><stop offset="0" stop-color="#FFF" stop-opacity=".45"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="f3" gradientUnits="userSpaceOnUse" cx="{W}" cy="{SY}" r="260"><stop offset="0" stop-color="#FFF" stop-opacity=".4"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></radialGradient>
+    <mask id="m1"><rect width="{W}" height="{PH}" fill="url(#f1)"/><rect width="{W}" height="{PH}" fill="url(#f2)"/><rect width="{W}" height="{PH}" fill="url(#f4)"/></mask>
+    <mask id="m3"><rect y="{SY}" width="{W}" height="{SH}" fill="url(#f3)"/></mask>
+    <filter id="gw" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.1 -.42"/></filter>
+    <filter id="gk" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="9"/><feColorMatrix values="0 0 0 0 .1  0 0 0 0 .1  0 0 0 0 .3  0 0 0 1.1 -.42"/></filter>
     <style>
     text{{font-family:{FONT}}} .m{{font-family:{MONO}}}
     .in{{opacity:0;animation:in .7s cubic-bezier(.2,.7,.2,1) forwards}}
@@ -157,7 +170,8 @@ def hero():
     @media (prefers-reduced-motion:reduce){{.in,.mint,.meet{{animation:none;opacity:1}}}}
     </style>
   </defs>''',
-       f'  <path d="{notch(W,PH,r,nw,nh,bw,bh)}" fill="#6C4CF1"/>',
+       f'  <path d="{notch(W,PH,r,nw,nh,bw,bh)}" fill="url(#pg)"/>',
+       f'  <g clip-path="url(#pc)"><circle cx="{W+10}" cy="{PH+70}" r="200" fill="#3FAE8E"/><rect width="{W}" height="{PH}" fill="url(#dots)" mask="url(#m1)"/><g fill="none" stroke="#FFFFFF" stroke-opacity=".38" stroke-width="1"><path d="M604 0 C560 60 600 120 660 150"/><path d="M340 {PH} C420 300 480 290 540 {PH}"/><path d="M700 {PH} C760 300 830 250 {W} 262"/></g><rect width="{W}" height="{PH}" filter="url(#gw)" opacity=".5"/></g>',
        f'  <text class="m" x="40" y="56" font-size="12.5" fill="#DCD3FF" letter-spacing="1.2">cookieimda · 서비스 기획 · UI/UX</text>',
        f'  <g class="in" style="animation-delay:.1s"><text data-max="560" x="40" y="116" font-size="30" font-weight="800" fill="#FFFFFF">화면을 그리는 데서 끝내지 않고,</text><text data-max="560" x="40" y="158" font-size="30" font-weight="800" fill="#FFFFFF">업무 흐름과 검증 기준까지 설계합니다</text></g>',
        f'  <g class="in" style="animation-delay:.35s"><text data-max="560" x="40" y="196" font-size="14.5" fill="#EFEAFF">AI 도구로 초안과 구현 시간을 줄이고, 그 시간을 검수에 씁니다</text></g>']
@@ -168,7 +182,7 @@ def hero():
         x+=w
         if i<2: o.append(f'  <path d="M{x+6:.0f} 230 H{x+20:.0f} m-5 -4 l5 4 l-5 4" fill="none" stroke="#DCD3FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>'); x+=26
     # 통해 브랜드 아이콘 (밝은 원판 위)
-    o.append('''  <circle cx="742" cy="224" r="108" fill="#F4F1FF"/>
+    o.append('''  <circle cx="742" cy="224" r="108" fill="#E9E6E3"/><rect x="634" y="116" width="216" height="216" clip-path="url(#dc)" filter="url(#gk)" opacity=".22"/>
   <g transform="translate(607 141) scale(.5)">
     <path d="M122 190 L92 252 L172 216 Z" fill="#4B36E6"/><ellipse cx="215" cy="130" rx="125" ry="98" fill="#4B36E6"/>
     <g class="mint"><path d="M392 262 L446 300 L424 238 Z" fill="#2FBF8F"/><ellipse cx="330" cy="190" rx="118" ry="92" fill="#2FBF8F" fill-opacity=".86"/></g>
@@ -176,17 +190,17 @@ def hero():
   </g>''')
     # 오른쪽 위 깨진 자리: 프로젝트 수
     x0=W-nw+10
-    o.append(f'  <g class="in" style="animation-delay:.6s"><rect x="{x0}" y="0" width="{nw-10}" height="{nh-10}" rx="20" fill="#F4F1FF"/><text x="{x0+20}" y="56" font-size="40" font-weight="800" fill="#6C4CF1">7</text><text data-max="150" x="{x0+58}" y="36" font-size="13.5" font-weight="800" fill="#2A1B5C">프로젝트</text><text data-max="150" x="{x0+58}" y="58" font-size="12.5" fill="#645B8C">팀 3 · 개인 4 · 2026.04 –</text></g>')
+    o.append(f'  <g class="in" style="animation-delay:.6s"><rect x="{x0}" y="0" width="{nw-10}" height="{nh-10}" rx="20" fill="#E6E6E9"/><rect x="{x0}" y="0" width="{nw-10}" height="{nh-10}" rx="20" filter="url(#gk)" opacity=".2"/><text x="{x0+20}" y="56" font-size="40" font-weight="800" fill="#2B3FB8">7</text><text data-max="150" x="{x0+58}" y="36" font-size="13.5" font-weight="800" fill="#14183F">프로젝트</text><text data-max="150" x="{x0+58}" y="58" font-size="12.5" fill="#3A3E63">팀 3 · 개인 4 · 2026.04 –</text></g>')
     # 왼쪽 아래 깨진 자리: 대표 작업
     y0=PH-bh+10
-    o.append(f'  <g class="in" style="animation-delay:.75s"><rect x="0" y="{y0}" width="{bw-10}" height="{bh-10}" rx="20" fill="#17123A"/><text data-max="250" x="22" y="{y0+28}" font-size="12" font-weight="700" fill="#A99BFF" letter-spacing=".5">대표 작업 · 통해</text><text data-max="250" x="22" y="{y0+54}" font-size="18" font-weight="800" fill="#FFFFFF">iOS App Store 출시</text><text data-max="250" x="22" y="{y0+76}" font-size="12" fill="#B9B3E0">실기기 22개 화면 테스트 · 9건 중 8건 수정</text></g>')
+    o.append(f'  <g class="in" style="animation-delay:.75s"><rect x="0" y="{y0}" width="{bw-10}" height="{bh-10}" rx="20" fill="#0E1238"/><rect x="0" y="{y0}" width="{bw-10}" height="{bh-10}" rx="20" filter="url(#gw)" opacity=".28"/><text data-max="250" x="22" y="{y0+28}" font-size="12" font-weight="700" fill="#9AA0FF" letter-spacing=".5">대표 작업 · 통해</text><text data-max="250" x="22" y="{y0+54}" font-size="18" font-weight="800" fill="#FFFFFF">iOS App Store 출시</text><text data-max="250" x="22" y="{y0+76}" font-size="12" fill="#B9B3E0">실기기 22개 화면 테스트 · 9건 중 8건 수정</text></g>')
     # 기술
-    o.append(f'  <rect x="0" y="{SY}" width="{W}" height="{SH}" rx="{r}" fill="#17123A"/><text class="m" x="32" y="{SY+36}" font-size="12.5" fill="#A99BFF" letter-spacing="1.5">SKILLS</text>')
+    o.append(f'  <rect x="0" y="{SY}" width="{W}" height="{SH}" rx="{r}" fill="#080E2D"/><g clip-path="url(#sc)"><circle cx="{W+20}" cy="{SY+SH+60}" r="170" fill="#2B2F9E" fill-opacity=".7"/><rect y="{SY}" width="{W}" height="{SH}" fill="url(#dots)" mask="url(#m3)"/><path d="M700 {SY+SH} C740 {SY+70} 820 {SY+40} {W} {SY+46}" fill="none" stroke="#8C93FF" stroke-opacity=".4"/><rect y="{SY}" width="{W}" height="{SH}" filter="url(#gw)" opacity=".3"/></g><text class="m" x="32" y="{SY+36}" font-size="12.5" fill="#9AA0FF" letter-spacing="1.5">SKILLS</text>')
     for ci,col in enumerate(SK):
         cx=32+ci*424
         for ri,(a,b) in enumerate(col):
             y=SY+66+ri*26
-            o.append(f'  <g class="in" style="animation-delay:{.9+ri*.08+ci*.04:.2f}s"><text data-max="98" x="{cx}" y="{y}" font-size="12.5" font-weight="700" fill="#A99BFF">{e(a)}</text><text data-max="296" x="{cx+104}" y="{y}" font-size="12.5" fill="#E4E1F7">{e(b)}</text></g>')
+            o.append(f'  <g class="in" style="animation-delay:{.9+ri*.08+ci*.04:.2f}s"><text data-max="98" x="{cx}" y="{y}" font-size="12.5" font-weight="700" fill="#9AA0FF">{e(a)}</text><text data-max="296" x="{cx+104}" y="{y}" font-size="12.5" fill="#E4E1F7">{e(b)}</text></g>')
     o.append('</svg>')
     return '\n'.join(o)+'\n'
 save('hero.svg',hero())
