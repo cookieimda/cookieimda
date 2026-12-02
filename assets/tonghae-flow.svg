@@ -10,7 +10,7 @@
       @keyframes s4{0%,20%{stroke-dashoffset:1;opacity:1}45%,82%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
       @media (prefers-reduced-motion:reduce){.a{animation:none}}
   </style></defs>
-  <rect width="880" height="470" rx="20" fill="#F4F1FF"/>
+  <rect x=".75" y=".75" width="878.5" height="468.5" rx="20" fill="#F4F1FF" stroke="#DCD3FF" stroke-width="1.5"/>
   <text x="28" y="46" font-size="13" font-weight="700" fill="#645B8C" letter-spacing="1.5">가져온 자료</text>
   <text x="336" y="46" font-size="13" font-weight="700" fill="#645B8C" letter-spacing="1.5">만든 것</text>
   <text x="606" y="46" font-size="13" font-weight="700" fill="#645B8C" letter-spacing="1.5">앱 화면</text>

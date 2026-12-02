@@ -45,7 +45,7 @@ def card(th,no,name,desc,tags,stats,flow,alt):
     gd,gid=glow(t,"g")
     o=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t d">',
        f'  <title id="t">{e(name)}</title><desc id="d">{e(alt)}</desc>','  <defs>'+gd+STYLE+'</defs>',
-       f'  <rect width="{W}" height="{H}" rx="18" fill="{t["bg"]}"/>']
+       f'  <rect x=".75" y=".75" width="{W-1.5}" height="{H-1.5}" rx="18" fill="{t["bg"]}" stroke="{t["line"]}" stroke-width="1.5"/>']
     if gid: o.append(f'  <rect width="{W}" height="{H}" rx="18" fill="url(#{gid}a)"/><rect width="{W}" height="{H}" rx="18" fill="url(#{gid}b)"/>')
     o.append(f'  <text class="m" x="48" y="60" font-size="12.5" fill="{t["acc"]}" letter-spacing="1.5">{no} / PROJECT</text>')
     x=W-48
@@ -101,8 +101,8 @@ def carousel():
     C=f"translate(440px,{cy}px) scale(1)"; L1=f"translate(170px,{cy}px) scale(.72)"; L2=f"translate(-40px,{cy}px) scale(.5)"
     R1=f"translate(710px,{cy}px) scale(.72)"; R2=f"translate(920px,{cy}px) scale(.5)"
     p=100/N; m=p*.2
-    kf=(f"0%,{p-m:.2f}%{{transform:{C};opacity:1}}{p:.2f}%,{2*p-m:.2f}%{{transform:{L1};opacity:.5}}{2*p:.2f}%{{transform:{L2};opacity:0}}"
-        f"{2*p+.01:.2f}%,{(N-1)*p-m:.2f}%{{transform:{R2};opacity:0}}{(N-1)*p:.2f}%,{100-m:.2f}%{{transform:{R1};opacity:.5}}100%{{transform:{C};opacity:1}}")
+    kf=(f"0%,{p-m:.2f}%{{transform:{C};opacity:1}}{p:.2f}%,{2*p-m:.2f}%{{transform:{L1};opacity:.72}}{2*p:.2f}%{{transform:{L2};opacity:0}}"
+        f"{2*p+.01:.2f}%,{(N-1)*p-m:.2f}%{{transform:{R2};opacity:0}}{(N-1)*p:.2f}%,{100-m:.2f}%{{transform:{R1};opacity:.72}}100%{{transform:{C};opacity:1}}")
     defs=[]; body=[]; dots=[]
     for k,(key,th,no,name,desc,tags,stats,flow,short,si) in enumerate(CARDS):
         t=T[th]; gd,gid=glow(t,f"c{k}"); defs.append(gd)
@@ -127,7 +127,7 @@ def carousel():
     .d{{animation:dt {DUR}s linear infinite;opacity:0}}
     @keyframes fl{{{kf}}}
     @keyframes dt{{0%,{p-m:.2f}%{{opacity:1}}{p:.2f}%,{100-m:.2f}%{{opacity:0}}100%{{opacity:1}}}}
-    @media (prefers-reduced-motion:reduce){{.c,.d{{animation:none}}.c0{{transform:{C};opacity:1}}.c1{{transform:{R1};opacity:.5}}.c{N-1}{{transform:{L1};opacity:.5}}.d:first-of-type{{opacity:1}}}}
+    @media (prefers-reduced-motion:reduce){{.c,.d{{animation:none}}.c0{{transform:{C};opacity:1}}.c1{{transform:{R1};opacity:.72}}.c{N-1}{{transform:{L1};opacity:.72}}.d:first-of-type{{opacity:1}}}}
   </style>'''
     return '\n'.join([f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t d">',
         f'  <title id="t">작업 넘겨보기</title><desc id="d">프로젝트 표지 {N}장이 3초마다 차례로 가운데로 넘어옵니다: {e(names)}.</desc>',

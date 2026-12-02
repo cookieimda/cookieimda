@@ -10,7 +10,7 @@
     @keyframes mv{0%{opacity:0;transform:translateX(0)}8%{opacity:1}92%{opacity:1}100%{opacity:0;transform:translateX(var(--d))}}
     @media (prefers-reduced-motion:reduce){.in,.ln{animation:none;opacity:1;stroke-dashoffset:0}.dot{animation:none}}
   </style></defs>
-  <rect width="880" height="318" rx="18" fill="#1A1D23"/>
+  <rect x=".75" y=".75" width="878.5" height="316.5" rx="18" fill="#1A1D23" stroke="#3A3F4A" stroke-width="1.5"/>
   <text class="m" x="48" y="60" font-size="12.5" fill="#D5DAE3" letter-spacing="1.5">07 / PROJECT</text>
   <g><rect x="758" y="43" width="74" height="24" rx="12" fill="none" stroke="#3A3F4A"/><text data-max="62" x="795" y="59.5" text-anchor="middle" font-size="12.5" fill="#A9B0BC">2026.04</text></g>
   <g><rect x="676" y="43" width="74" height="24" rx="12" fill="none" stroke="#3A3F4A"/><text data-max="62" x="713" y="59.5" text-anchor="middle" font-size="12.5" fill="#A9B0BC">개인 작업</text></g>

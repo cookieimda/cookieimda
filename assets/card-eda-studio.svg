@@ -10,7 +10,7 @@
     @keyframes mv{0%{opacity:0;transform:translateX(0)}8%{opacity:1}92%{opacity:1}100%{opacity:0;transform:translateX(var(--d))}}
     @media (prefers-reduced-motion:reduce){.in,.ln{animation:none;opacity:1;stroke-dashoffset:0}.dot{animation:none}}
   </style></defs>
-  <rect width="880" height="318" rx="18" fill="#F2F5F4"/>
+  <rect x=".75" y=".75" width="878.5" height="316.5" rx="18" fill="#F2F5F4" stroke="#CBD5D2" stroke-width="1.5"/>
   <rect width="880" height="318" rx="18" fill="url(#ga)"/><rect width="880" height="318" rx="18" fill="url(#gb)"/>
   <text class="m" x="48" y="60" font-size="12.5" fill="#0F6E64" letter-spacing="1.5">04 / PROJECT</text>
   <g><rect x="747" y="43" width="85" height="24" rx="12" fill="none" stroke="#CBD5D2"/><text data-max="73" x="790" y="59.5" text-anchor="middle" font-size="12.5" fill="#5C6A66">2026.10 –</text></g>

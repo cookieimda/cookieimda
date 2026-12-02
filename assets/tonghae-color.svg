@@ -14,7 +14,7 @@
       @media (prefers-reduced-motion:reduce){.in{animation:none;opacity:1}.h{animation:none}}
     </style>
   </defs>
-  <rect width="880" height="644" rx="20" fill="#F4F1FF"/>
+  <rect x=".75" y=".75" width="878.5" height="642.5" rx="20" fill="#F4F1FF" stroke="#DCD3FF" stroke-width="1.5"/>
   <text class="m" x="36" y="52" font-size="12.5" fill="#4B33B8" letter-spacing="1.5">COLOUR</text>
   <text data-max="800" x="36" y="88" font-size="25" font-weight="800" fill="#2A1B5C">앱 화면에 쓴 색과 쓰인 자리</text>
   <rect x="36" y="112" width="482" height="480" rx="18" fill="#FFFFFF" stroke="#ECE8FB"/>

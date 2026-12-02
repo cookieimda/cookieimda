@@ -173,14 +173,12 @@
 
 <a href="https://steel-rookie-dx-onboarding.onrender.com"><img src="assets/card-st-rookie.svg" alt="ST-ROOKIE: 제철소 신입사원 온보딩 3D 학습 서비스. 5인 팀 조장 · 2026.09 – 10. 공정 인과 모델 변수 20, 변수 사이 연결 관계 17, 다시 만든 3D 공정 모델 4. 한 일: What-if 공정 실습 기획·구현. 검증: 범위 이탈 경고, 추정 계수 명시. 결과: 라이브 데모 공개." width="100%"></a>
 
-<details>
-<summary>ST-ROOKIE 자세히 보기</summary>
-
-<br>
-
 <img src="assets/st-rookie-demo.gif" alt="시작 화면에서 시연 계정으로 로그인한 뒤 제선·제강·연주·열간압연 4개 공정이 차례로 올라오는 3D 공정 지도" width="100%">
 
 <sub>시작 화면 → 시연 계정 로그인 → 제선·제강·연주·열간압연 4개 공정이 차례로 올라오는 3D 공정 지도 (라이브 데모 실제 녹화)</sub>
+
+<details>
+<summary>ST-ROOKIE 자세히 보기</summary>
 
 <br>
 

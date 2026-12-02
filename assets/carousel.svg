@@ -4,9 +4,9 @@
     text{font-family:'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',system-ui,sans-serif} .m{font-family:ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace}
     .c{animation:fl 21s cubic-bezier(.4,0,.2,1) infinite;opacity:0}
     .d{animation:dt 21s linear infinite;opacity:0}
-    @keyframes fl{0%,11.43%{transform:translate(440px,150px) scale(1);opacity:1}14.29%,25.71%{transform:translate(170px,150px) scale(.72);opacity:.5}28.57%{transform:translate(-40px,150px) scale(.5);opacity:0}28.58%,82.86%{transform:translate(920px,150px) scale(.5);opacity:0}85.71%,97.14%{transform:translate(710px,150px) scale(.72);opacity:.5}100%{transform:translate(440px,150px) scale(1);opacity:1}}
+    @keyframes fl{0%,11.43%{transform:translate(440px,150px) scale(1);opacity:1}14.29%,25.71%{transform:translate(170px,150px) scale(.72);opacity:.72}28.57%{transform:translate(-40px,150px) scale(.5);opacity:0}28.58%,82.86%{transform:translate(920px,150px) scale(.5);opacity:0}85.71%,97.14%{transform:translate(710px,150px) scale(.72);opacity:.72}100%{transform:translate(440px,150px) scale(1);opacity:1}}
     @keyframes dt{0%,11.43%{opacity:1}14.29%,97.14%{opacity:0}100%{opacity:1}}
-    @media (prefers-reduced-motion:reduce){.c,.d{animation:none}.c0{transform:translate(440px,150px) scale(1);opacity:1}.c1{transform:translate(710px,150px) scale(.72);opacity:.5}.c6{transform:translate(170px,150px) scale(.72);opacity:.5}.d:first-of-type{opacity:1}}
+    @media (prefers-reduced-motion:reduce){.c,.d{animation:none}.c0{transform:translate(440px,150px) scale(1);opacity:1}.c1{transform:translate(710px,150px) scale(.72);opacity:.72}.c6{transform:translate(170px,150px) scale(.72);opacity:.72}.d:first-of-type{opacity:1}}
   </style></defs>
   <g class="c c0" style="animation-delay:0s">
     <rect x="-150" y="-112" width="300" height="224" rx="20" fill="#F4F1FF" stroke="#DCD3FF" stroke-width="1.5"/>
