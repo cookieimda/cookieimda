@@ -3,7 +3,7 @@
 <!-- 카드·맨 위 그림·넘겨보는 그림은 tools/gen_cards.py로 만든 SVG. 새 작업은 CARDS에 한 줄을 넣고, '작업 기록' 맨 위에 카드와 <details>를 추가. 상세는 한 일 / 검증한 것 / 결과 세 묶음으로 씀 -->
 <!-- 원칙: 이모지 금지 · 카드는 프로젝트마다 그 프로젝트 화면의 색 · 커밋·PR 수는 적지 않음 · 표와 배지는 쓰지 않고 목록과 글자 링크로 -->
 
-<img src="assets/hero.svg" alt="화면을 그리는 데서 끝내지 않고 업무 흐름과 검증 기준까지 설계합니다. AI 도구로 초안과 구현 시간을 줄이고 그 시간을 검수에 씁니다. 프로젝트 7개(팀 3, 개인 4). 대표 작업 통해: iOS App Store 출시, 실기기 22개 화면 테스트, 9건 중 8건 수정. 기술: 서비스 기획, UI/UX, 디자인 시스템, 3ds Max, Maya, Blender, Unreal Engine 5, Claude, Gemini API, Ollama, RAG, JavaScript, TypeScript, Three.js, Capacitor, Python, FastAPI, Node.js, PostgreSQL, SQL, pandas, Tableau, GA4." width="100%">
+<img src="assets/hero.svg" alt="화면을 그리는 데서 끝내지 않고 업무 흐름과 검증 기준까지 설계합니다. AI 도구로 초안과 구현 시간을 줄이고 그 시간을 검수에 씁니다. 프로젝트 7개(팀 3, 개인 4). 대표 작업 통해: iOS 안드로이드 어플 출시, 실기기 22개 화면 테스트, 9건 중 8건 수정. 기술: 서비스 기획, UI/UX, 디자인 시스템, 3ds Max, Maya, Blender, Unreal Engine 5, Claude, Gemini API, Ollama, RAG, JavaScript, TypeScript, Three.js, Capacitor, Python, FastAPI, Node.js, PostgreSQL, SQL, pandas, Tableau, GA4." width="100%">
 
 복잡한 업무 요구사항을 구조화해 화면 설계와 웹 프로토타입으로 구체화합니다. 3D 그래픽에서 출발해 데이터 분석과 AI 활용 역량을 쌓았고, 화면을 그리는 데 그치지 않고 업무 흐름과 검증 기준까지 설계하는 방향으로 넓혀 왔습니다.
 
